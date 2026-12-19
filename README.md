@@ -56,7 +56,7 @@ outputs/   classification map, zonal statistics tables
 docs/      interactive web map (served with GitHub Pages)
 ```
 
-## Step-by-step
+## Step-by-step guide
 
 1. **Install R and the required packages.** Install R, then install the packages used by the project:
 
